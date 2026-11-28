@@ -3,9 +3,9 @@
 import React, { useState } from 'react';
 
 const THEMES = [
-  { id: 't1', name: 'Milliy Atlas & Zamonaviy Klassika', palette: ['#B45309', '#FEF3C7', '#1E293B'], estimate: '15 000 000 - 25 000 000 so''m', chairs: 'Gold Tiffany', lighting: 'Issiq oltin chiroqlar' },
-  { id: 't2', name: 'Minimalist White & Gold', palette: ['#FFFFFF', '#D4AF37', '#78716C'], estimate: '18 000 000 - 30 000 000 so''m', chairs: 'Shaffof Ghost stul', lighting: 'Sovuq oq proektorlar' },
-  { id: 't3', name: 'Hovli & Bog'' Romantikasi (Outdoor)', palette: ['#15803D', '#FDE68A', '#FFFBEB'], estimate: '12 000 000 - 20 000 000 so''m', chairs: 'Yog''och Crossback', lighting: 'Retro Edison lampochkalar' }
+  { id: 't1', name: "Milliy Atlas & Zamonaviy Klassika", palette: ['#B45309', '#FEF3C7', '#1E293B'], estimate: "15 000 000 - 25 000 000 so'm", chairs: "Gold Tiffany", lighting: "Issiq oltin chiroqlar" },
+  { id: 't2', name: "Minimalist White & Gold", palette: ['#FFFFFF', '#D4AF37', '#78716C'], estimate: "18 000 000 - 30 000 000 so'm", chairs: "Shaffof Ghost stul", lighting: "Sovuq oq proektorlar" },
+  { id: 't3', name: "Hovli & Bog' Romantikasi (Outdoor)", palette: ['#15803D', '#FDE68A', '#FFFBEB'], estimate: "12 000 000 - 20 000 000 so'm", chairs: "Yog'och Crossback", lighting: "Retro Edison lampochkalar" }
 ];
 
 export default function ThemesLookbookPage() {

@@ -9,7 +9,10 @@ export default function EventCommandCenterPage({ params }: { params: Promise<{ e
   const [newDate, setNewDate] = useState('2026-12-20');
   const [conflictReport, setConflictReport] = useState<any | null>(null);
   const [collaboratorPhone, setCollaboratorPhone] = useState('');
-  const [collaborators, setCollaborators] = useState(['+998 90 111-22-33 (Tashkilotchi)', '+998 93 555-66-77 (Oila a''zosi)']);
+  const [collaborators, setCollaborators] = useState([
+    "+998 90 111-22-33 (Tashkilotchi)",
+    "+998 93 555-66-77 (Oila a'zosi)"
+  ]);
 
   const checkDateChange = async (targetDate: string) => {
     setNewDate(targetDate);
@@ -29,10 +32,10 @@ export default function EventCommandCenterPage({ params }: { params: Promise<{ e
       <div className="bg-white p-5 rounded-2xl border border-stone-200 flex flex-wrap items-center justify-between gap-4">
         <div>
           <span className="text-xs font-bold text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-md">Tadbir ID: {resolvedParams.eventId}</span>
-          <h1 className="text-xl font-extrabold mt-1">Markaziy Tadbir Boshqaruvi & Byudjet</h1>
+          <h1 className="text-xl font-extrabold mt-1">Markaziy Tadbir Boshqaruvi &amp; Byudjet</h1>
         </div>
         <div className="flex items-center gap-3">
-          <label className="text-xs font-bold text-zinc-600">Sanani o'zgartirish:</label>
+          <label className="text-xs font-bold text-zinc-600">Sanani o&apos;zgartirish:</label>
           <input
             type="date"
             value={newDate}
@@ -44,7 +47,7 @@ export default function EventCommandCenterPage({ params }: { params: Promise<{ e
 
       {conflictReport && !conflictReport.canAutoMove && (
         <div className="p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900">
-          <strong>Sana ziddiyati aniqlandi!</strong> {conflictReport.conflicts.length} ta tasdiqlangan ta'minotchida yangi sanada zaxira yetarli emas.
+          <strong>Sana ziddiyati aniqlandi!</strong> {conflictReport.conflicts.length} ta tasdiqlangan ta&apos;minotchida yangi sanada zaxira yetarli emas.
         </div>
       )}
 
@@ -55,8 +58,8 @@ export default function EventCommandCenterPage({ params }: { params: Promise<{ e
         </div>
 
         <div className="bg-white p-5 rounded-2xl border border-stone-200 space-y-4 h-fit">
-          <h2 className="font-extrabold text-base">Oila & Koordinatorlarni Taklif Qilish</h2>
-          <p className="text-xs text-zinc-500">Byudjet va takliflarni birgalikda ko'rish uchun yaqinlaringizni qo'shing.</p>
+          <h2 className="font-extrabold text-base">Oila &amp; Koordinatorlarni Taklif Qilish</h2>
+          <p className="text-xs text-zinc-500">Byudjet va takliflarni birgalikda ko&apos;rish uchun yaqinlaringizni qo&apos;shing.</p>
           <div className="space-y-1.5 text-xs">
             {collaborators.map((c, idx) => (
               <div key={idx} className="p-2.5 rounded-xl bg-stone-50 border border-stone-200 font-semibold">{c}</div>
@@ -78,7 +81,7 @@ export default function EventCommandCenterPage({ params }: { params: Promise<{ e
               }}
               className="px-3 py-2 rounded-xl bg-zinc-900 text-white text-xs font-bold"
             >
-              Qo'shish
+              Qo&apos;shish
             </button>
           </div>
         </div>

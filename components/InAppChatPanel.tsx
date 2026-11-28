@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 
 export default function InAppChatPanel({ recipientName }: { recipientName: string }) {
   const [messages, setMessages] = useState([
-    { sender: 'vendor', text: 'Assalomu alaykum! 250 ta Gold Tiffany stul 20-dekabr sanasiga tayyor. Yetkazib berish Toshkent bo''ylab bepul.' }
+    { sender: 'vendor', text: "Assalomu alaykum! 250 ta Gold Tiffany stul 20-dekabr sanasiga tayyor. Yetkazib berish Toshkent bo'ylab bepul." }
   ]);
   const [draft, setDraft] = useState('');
 
