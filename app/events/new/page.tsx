@@ -11,7 +11,7 @@ export default function NewEventWizardPage() {
   const [eventDate, setEventDate] = useState('2026-12-20');
   const [guestCount, setGuestCount] = useState(300);
   const [budgetUzs, setBudgetUzs] = useState(120000000);
-  const [locationAddress, setLocationAddress] = useState('Toshkent, Mirzo Ulug''bek tumani');
+  const [locationAddress, setLocationAddress] = useState("Toshkent, Mirzo Ulug'bek tumani");
 
   const handleCreate = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -44,7 +44,7 @@ export default function NewEventWizardPage() {
             className={`p-4 rounded-2xl border text-left ${model === 'model_a_independent' ? 'border-amber-600 bg-amber-50/40' : 'border-stone-200'}`}
           >
             <div className="font-extrabold text-sm">Model A: Mustaqil / Hovli</div>
-            <div className="text-xs text-zinc-500 mt-1">O'z joyingizga stul, stol, tent, dekor va oshpazlarni alohida yig'ish.</div>
+            <div className="text-xs text-zinc-500 mt-1">O&apos;z joyingizga stul, stol, tent, dekor va oshpazlarni alohida yig&apos;ish.</div>
           </button>
 
           <button
@@ -52,8 +52,8 @@ export default function NewEventWizardPage() {
             onClick={() => setModel('model_b_toyxona')}
             className={`p-4 rounded-2xl border text-left ${model === 'model_b_toyxona' ? 'border-amber-600 bg-amber-50/40' : 'border-stone-200'}`}
           >
-            <div className="font-extrabold text-sm">Model B: To'yxona Paketi</div>
-            <div className="text-xs text-zinc-500 mt-1">Tayyor zallar, menyu paketlari va qo'shimcha tashqi xizmatlar.</div>
+            <div className="font-extrabold text-sm">Model B: To&apos;yxona Paketi</div>
+            <div className="text-xs text-zinc-500 mt-1">Tayyor zallar, menyu paketlari va qo&apos;shimcha tashqi xizmatlar.</div>
           </button>
         </div>
 
